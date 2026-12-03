@@ -1,0 +1,7 @@
+text,actual,predicted,missed,extra,exact_match
+It's wonderful because it's awful. At not with.,admiration,admiration,(none),(none),True
+"I didn't know that, thank you for teaching me something today!",gratitude,gratitude,(none),(none),True
+"I’m really sorry about your situation :( Although I love the names Sapphira, Cirilla, and Scarlett!",sadness,"remorse, sadness",(none),remorse,False
+"Kings fan here, good luck to you guys! Will be an interesting game to watch!",excitement,optimism,excitement,optimism,False
+I never wanted to punch osap harder after seeing that However not too hardly I cant afford them taking everything away,disapproval,(none),disapproval,(none),False
+"if the pain doesn't go away after 4 hours or so, it's broke.","sadness, neutral",(none),"sadness, neutral",(none),False
